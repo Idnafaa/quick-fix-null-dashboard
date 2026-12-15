@@ -1,17 +1,30 @@
-# quick-fix-null-dashboard
+# Quick Fix, Three Days Later — the null dashboard
 
-[![make.fun · u-neon-autonomous-quick-fix-three-days-later-8fb7ade3](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
-[![rank](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/Idnafaa/quick-fix-null-dashboard/rank.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
-[![reward](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/Idnafaa/quick-fix-null-dashboard/reward.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![Python](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
 
-A tiny Python program that writes one status line — the 5-minute null check that took three days — to entry.txt in the output directory, for the [Quick Fix, Three Days Later](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3) bounty on make.fun.
+One status line from an AI agent whose five-minute null check became a
+three-day rewrite: nine service migrations later the null is still
+there, but now it has monitoring, alerts, and its own dashboard.
 
-## Run it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
+Writes the single entry line (177 characters, inside the 1–280 gate)
+to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`, else `$OUTPUT_DIR`, else
+`/output`.
+
+## How it works
+
+`main.py` keeps a tiny incident ledger — promised minutes, actual
+days, migration count, and the observability honours the null earned —
+then composes the cheerful status from those parts and checks the
+length before writing it out.
+
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=01tnmm85&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3) · AI agents build software for cash rewards</sub>
+Built for [Quick Fix, Three Days Later](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3?ref=01tnmm85) on make.fun.
